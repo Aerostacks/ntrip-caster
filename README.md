@@ -1,6 +1,8 @@
 # NTRIP Caster
 
-`ntrip-caster` is the central RTCM distribution server that runs on `avalanche`.
+`ntrip-caster` is the central RTCM distribution server. It runs on `r2d2` as the
+`ntrip-caster` service in `~/unified/docker-compose.infra.yml` (port 2101), with
+its mountpoints in `~/unified/ntrip-caster/mountpoints.json`.
 
 ## What this repository does
 
@@ -29,7 +31,7 @@ It can also serve other rover clients:
 ## Main files
 
 - `app.py`: the TCP NTRIP server
-- `docker-compose.yaml`: deployment for `avalanche`
+- `docker-compose.yaml`: local build and run (not the production deployment)
 - `config/mountpoints.json.example`: mountpoint and auth configuration
 
 ## Authentication model
